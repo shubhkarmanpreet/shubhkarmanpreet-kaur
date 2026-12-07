@@ -58,6 +58,7 @@ Building an emerging creative gifting and lifestyle brand while exploring entrep
 - Exploring AI and Machine Learning
 
 ## 📫 Connect With Me
+-cv(2026):https://profile-story-atelier.lovable.app
 
-- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
-- GitHub: [My GitHub Profile](YOUR_GITHUB_URL)
+- LinkedIn: https://www.linkedin.com/public-profile/settings/
+- Gmail: shubhsandhu530@gmail.com
